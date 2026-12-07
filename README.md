@@ -1,6 +1,7 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
-
+## DATE:10.11.2026
+## NAME:KAVIYA.K
+## REF NO:26018968
 ## AIM: 
 To create the solid model from given drawing and section the solid model
 
@@ -11,37 +12,76 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. To create the given sketch, Create a new sketch/new 
+design part.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. In the left side corner of the sketch, there is a document 
+setting box and inside it contains the units(like mm,g and 
+m,kg). Change the units to m,kg and set it as default.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Then, Select the plane as front view . After that, create a 
+line of distance 0.721 at the origin vertically.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Then, Create a line at the end of the line created at a 
+distance of 1.986. And there will be a point where both the 
+lines will meet.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Create a circle at the y axis parallel to the point where 
+both the lines we created meet. At that point, Create a 
+circle of radius 2.113.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+<img width="660" height="351" alt="image" src="https://github.com/user-attachments/assets/10248b76-345f-4377-8a3c-a26609531fcf" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6.Create another circle at the same point of radius 2.261.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+<img width="713" height="168" alt="image" src="https://github.com/user-attachments/assets/2651ba48-3f90-46a1-9d56-c1136172b0b1" />
 
-7.Use extrude option to convert 3D model from sketch
+7.After that,Create a line at the y axis at a distance of 1.501 
+vertically.Then ,Create another line at a distance of 1.366 
+horizontally at the end of line created.  
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+8. Then, Create a line at a distance of 0.148vertically at 
+the end point of the line created.Next, Create a line at a 
+distance of 0.123 horizontally at the line of 1.501. Then, 
+Create a line straight to the line of 0.123.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+9. And also create a line at the end point of 0.148. After 
+that we have to use the trim option in the modify box to 
+trim the unnecessary one.
+
+<img width="647" height="220" alt="image" src="https://github.com/user-attachments/assets/ff617f34-7efa-4b52-8da7-75e448d415e7" />
+
+10.Then, create a line of distance 0.148 between the two 
+circles.
+
+<img width="692" height="176" alt="image" src="https://github.com/user-attachments/assets/bfcd0d87-ed30-495b-8cf6-61fe87b79a09" />
+
+11. After creating the sketch, click finish sketch
+
+<img width="678" height="237" alt="image" src="https://github.com/user-attachments/assets/7ed5dcc6-ffd2-42d1-b2aa-9852a2cf633e" />
+
+12. After that use the revolve option in the create box, 
+select the body and select the plane it has to be revolved 
+and select it.
+
+<img width="817" height="806" alt="image" src="https://github.com/user-attachments/assets/5ef98a2c-a4f7-4d6f-814f-0691a03b1137" />
+
+13. After that use the fillet option in the modify box, and 
+select the both the line at the bottom at a distance of 0.10.
+
+<img width="662" height="721" alt="image" src="https://github.com/user-attachments/assets/d0307698-0f00-4cb6-97d7-d5dc0eef5d84" />
+
+14. After finishing the sketch, switch to drawing mode to 
+plot the sketch in ISO standard.
+
+<img width="590" height="738" alt="image" src="https://github.com/user-attachments/assets/d93e42cc-38b8-4cb3-b6b4-991606ccf880" />
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="650" height="731" alt="image" src="https://github.com/user-attachments/assets/88a512b8-bfca-40d6-937a-a1626def8939" />
 
 
 ## RESULT:
